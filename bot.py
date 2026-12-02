@@ -8,9 +8,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 
 # Вставьте сюда ваш новый токен
-import os
-TOKEN = os.getenv("BOT_TOKEN")
-
+TOKEN = "9283816732:AAFgjsMbmdBPZzbE_LiwkohF9xbBYeCeTcQ"
 
 # Настройка прокси для бесплатного PythonAnywhere (на VPS можно убрать session)
 bot = Bot(token=TOKEN)
